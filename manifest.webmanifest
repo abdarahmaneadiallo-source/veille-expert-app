@@ -1,0 +1,19 @@
+{
+  "id": "/veille-expert-app/",
+  "name": "Veille Expert",
+  "short_name": "Veille Expert",
+  "description": "Parcours de 24 semaines pour devenir expert en veille réglementaire autoroutière.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9edf0",
+  "theme_color": "#e9edf0",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icones/icone-masque-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
